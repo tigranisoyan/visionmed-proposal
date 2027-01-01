@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Կայքի առաջարկ՝ Visionmed ակնաբուժական կլինիկա</title>
+<meta name="description" content="Կայքի առաջարկ կլինիկայի համար։ Պաշտոնական կայք չէ, գրանցումը փորձնական է։">
+<meta property="og:title" content="Կայքի առաջարկ՝ Visionmed ակնաբուժական կլինիկա">
+<meta property="og:description" content="Պաշտոնական կայք չէ, գրանցումը փորձնական է։">
+<meta property="og:image" content="photos/garden.jpg">
+<meta name="robots" content="noindex,nofollow,noimageindex">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wdth,wght@62.5..100,100..900&family=Noto+Serif+Armenian:wdth,wght@62.5..100,100..900&display=swap" rel="stylesheet">
+<style>
+:root { --ink: #10261d; --ivy: #1d5a41; --ivy-dark: #123c2b; --leaf: #e4efe8; --tuff: #f0cdb8; --blue: #0f6ca3; --white: #fff; --line: #b9cbc1; }
+html { font-size: 18px; scroll-behavior: smooth; scroll-padding-top: 1rem; }
+html[data-size="1"] { font-size: 27px; } html[data-size="2"] { font-size: 23px; } html[data-size="3"] { font-size: 20px; }
+* { box-sizing: border-box; margin: 0; }
+body { font: 400 1rem/1.65 "Noto Sans Armenian", sans-serif; color: var(--ink); background: var(--white); overflow-wrap: break-word; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; } button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 4px solid var(--blue); outline-offset: 3px; }
+.wrap { width: min(1180px, 100% - 40px); margin-inline: auto; }
+.draft { background: var(--ivy-dark); color: #fff; font-size: 15px; line-height: 1.45; padding: 10px 0; }
+h1, h2 { font-family: "Noto Serif Armenian", serif; font-weight: 600; line-height: 1.2; text-wrap: balance; }
+h1 { font-size: clamp(2rem, 4.2vw, 3rem); } h2 { font-size: clamp(1.6rem, 3.2vw, 2.3rem); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: .5rem 1.4rem; border-radius: .4rem; background: var(--ivy); color: #fff; text-decoration: none; font-weight: 600; border: 0; }
+.btn:hover { background: var(--ivy-dark); }
+.btn--line { background: #fff; color: var(--ivy); box-shadow: inset 0 0 0 2px var(--ivy); } .btn--line:hover { background: var(--leaf); }
+.acts { display: flex; flex-wrap: wrap; gap: .7rem; }
+
+.top { border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.5rem; padding-block: .8rem; }
+.logo { display: flex; align-items: center; gap: .6rem; font-weight: 700; font-size: 1.2rem; text-decoration: none; }
+.logo svg { width: 2.1rem; height: 2.1rem; }
+.top nav { display: flex; flex-wrap: wrap; gap: .2rem 1.4rem; margin-left: auto; }
+.top nav a { text-decoration: none; padding: .5rem 0; } .top nav a:hover { text-decoration: underline; text-underline-offset: .3em; }
+
+.hero .wrap { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 2.5rem clamp(2rem, 6vw, 5rem); align-items: center; padding-block: clamp(2rem, 5vw, 4rem); }
+.chart { border: 2px solid var(--ink); padding: 1.25rem 1rem 1rem; text-align: center; background: #fff; }
+.chart p { font-size: 16px; line-height: 1.5; max-width: 32ch; margin: 0 auto 10px; }
+.chart button { display: flex; align-items: center; justify-content: center; position: relative; width: 100%; min-height: 48px; background: none; border: 0; border-radius: 6px; font-weight: 700; line-height: 1.1; letter-spacing: .22em; padding: 4px 0 4px .22em; }
+.chart button:hover { background: var(--leaf); }
+.chart button:nth-of-type(1) { font-size: clamp(110px, 15vw, 170px); } .chart button:nth-of-type(2) { font-size: clamp(64px, 8vw, 92px); }
+.chart button:nth-of-type(3) { font-size: clamp(40px, 5vw, 56px); } .chart button:nth-of-type(4) { font-size: clamp(25px, 3vw, 34px); }
+.chart button[aria-pressed=true]::before { content: ""; position: absolute; left: 10px; width: 14px; height: 14px; border-radius: 50%; background: var(--blue); }
+.hero__say p { margin: 1.1rem 0 1.6rem; max-width: 44ch; }
+.hero__say .hours { font-weight: 600; margin-bottom: 1.6rem; }
+
+.site { position: relative; }
+.site img { height: clamp(18rem, 44vw, 34rem); object-position: 50% 60%; }
+
+.serv { padding: clamp(3rem, 7vw, 5.5rem) 0; }
+.serv ul { list-style: none; padding: 0; margin-top: 1.8rem; border-top: 2px solid var(--ink); }
+.serv li { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.3fr) auto; gap: .5rem 2.5rem; align-items: center; padding: 1.3rem 0; border-bottom: 1px solid var(--line); }
+.serv h3 { font-size: 1.15rem; line-height: 1.35; }
+
+.book { background: var(--leaf); padding: clamp(3rem, 7vw, 5.5rem) 0; }
+.book h3 { font-size: 1.05rem; margin: 1.8rem 0 .7rem; }
+.pick { display: flex; flex-wrap: wrap; gap: .55rem; }
+.pick button { min-height: 3rem; padding: .4rem 1rem; border: 2px solid var(--ivy); border-radius: .4rem; background: #fff; text-align: left; line-height: 1.3; }
+.pick button:hover { background: var(--tuff); } .pick button[aria-pressed=true] { background: var(--ivy); color: #fff; }
+.done { margin-top: 2rem; background: #fff; border: 2px solid var(--ivy); border-radius: .4rem; padding: 1.4rem; max-width: 46rem; }
+.done p + p { margin-top: .5rem; } .done strong { font-size: 1.2rem; } .done .acts { margin-top: 1rem; }
+
+.day { padding: clamp(3rem, 7vw, 5.5rem) 0; }
+.day .wrap { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 2rem 4rem; }
+.day dt { font-weight: 700; } .day dd { margin: .2rem 0 1.4rem; }
+
+.place { background: var(--tuff); }
+.place .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.5rem 4rem; padding-block: clamp(3rem, 7vw, 5.5rem); align-items: center; }
+.place img { aspect-ratio: 4/3; }
+.place dl { margin: 1.4rem 0 1.8rem; } .place dt { font-weight: 600; } .place dd { margin: 0 0 .9rem; }
+.place dd a { font-weight: 600; font-size: 1.15rem; display: inline-block; padding: .2rem 0; }
+footer { background: var(--ivy-dark); color: #dfeae4; padding: 1.8rem 0; font-size: .9rem; }
+
+@media (max-width: 860px) {
+  .hero .wrap, .day .wrap, .place .wrap { grid-template-columns: minmax(0, 1fr); }
+  .hero__say { order: -1; }
+  .top nav { display: none; }
+  .serv li { grid-template-columns: minmax(0, 1fr); } .serv .btn { justify-self: start; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<p class="draft"><span class="wrap" style="display:block"><b>Սա կայքի առաջարկ է, ոչ թե կլինիկայի պաշտոնական կայքը։</b> Գրանցումը փորձնական է. իրական այցի համար զանգահարեք կլինիկա։</span></p>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#main"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M2 20C9 9 31 9 38 20 31 31 9 31 2 20Z" fill="none" stroke="#1d5a41" stroke-width="3"/><circle cx="20" cy="20" r="6.5" fill="#0f6ca3"/></svg>Visionmed</a>
+  <nav aria-label="Բաժիններ"><a href="#serv">Ծառայություններ</a><a href="#book">Գրանցվել</a><a href="#day">Այցի օրը</a><a href="#place">Հասցե</a></nav>
+</div></header>
+
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="chart" role="group" aria-label="Տառերի չափը">
+    <p>Սեղմեք այն տողը, որը հեշտ եք կարդում։ Էջի տառերը կհարմարվեն ձեզ։</p>
+    <button type="button" data-s="1" aria-label="Ամենամեծ տառեր">Տ</button>
+    <button type="button" data-s="2" aria-label="Շատ մեծ տառեր">ԵՍ</button>
+    <button type="button" data-s="3" aria-label="Մեծ տառեր">ՈՂՈ</button>
+    <button type="button" data-s="4" aria-label="Սովորական տառեր">ՒԹՅՈՒՆ</button>
+  </div>
+  <div class="hero__say">
+    <h1>Ակնաբուժական կլինիկա Արաբկիրում</h1>
+    <p>Ստուգում ենք տեսողությունը, բուժում և վիրահատում ենք աչքի հիվանդությունները։</p>
+    <p class="hours">Երկուշաբթիից ուրբաթ, 09:30–18:00</p>
+    <div class="acts"><a class="btn" href="#book">Գրանցվել այցի</a><a class="btn btn--line" href="tel:+37441900920">041 90 09 20</a></div>
+  </div>
+</div></section>
+
+<section class="site"><img src="photos/garden.jpg" alt="Կլինիկայի շենքը՝ բաղեղապատ պատով, կամարներով և վարդերով"></section>
+
+<section class="serv" id="serv"><div class="wrap">
+  <h2>Ինչով կարող ենք օգնել</h2>
+  <ul id="list"></ul>
+</div></section>
+
+<section class="book" id="book"><div class="wrap">
+  <h2>Գրանցվել այցի</h2>
+  <h3 id="l1">Ինչի՞ համար եք գալիս</h3><div class="pick" id="why" role="group" aria-labelledby="l1"></div>
+  <h3 id="l2">Ո՞ր օրը</h3><div class="pick" id="days" role="group" aria-labelledby="l2"></div>
+  <h3 id="l3">Ո՞ր ժամին</h3><div class="pick" id="times" role="group" aria-labelledby="l3"></div>
+  <div id="done" aria-live="polite"></div>
+</div></section>
+
+<section class="day" id="day"><div class="wrap">
+  <h2>Այցի օրը</h2>
+  <dl>
+    <dt>Ի՞նչ վերցնել</dt><dd>Ձեր ակնոցը, նախկին հետազոտությունների պատասխանները և այն դեղերի ցանկը, որոնք ընդունում եք։</dd>
+    <dt>Կարո՞ղ եմ մեքենա վարել զննումից հետո</dt><dd>Եթե բժիշկը կաթիլներով լայնացնի բիբը, տեսողությունը մի քանի ժամ մշուշոտ կլինի։ Ավելի լավ է գալ տաքսիով կամ ուղեկցողի հետ։</dd>
+    <dt>Ոսպնյակներ եմ կրում</dt><dd>Զանգահարեք նախապես. կասենք՝ այցից քանի օր առաջ հանել դրանք։</dd>
+    <dt>Ապահովագրություն ունեմ</dt><dd>Զանգահարեք ապահովագրության բաժին՝ <a href="tel:+37411900920">011 90 09 20</a>։</dd>
+  </dl>
+</div></section>
+
+<section class="place" id="place"><div class="wrap">
+  <img loading="lazy" src="photos/door.jpg" alt="Մուտքի դուռը և կլինիկայի ցուցանակը՝ վարդագույն տուֆե պատին">
+  <div>
+    <h2>Հյուսիսային ճառագայթ 2</h2>
+    <dl>
+      <dt>Ընդունարան</dt><dd><a href="tel:+37441900920">041 90 09 20</a><br><a href="tel:+37495900920">095 90 09 20</a></dd>
+      <dt>Մոտակա կանգառը</dt><dd>Բաբայան փողոց, մոտ 200 մետր</dd>
+      <dt>Մատչելիություն</dt><dd>Կան թեքահարթակ, անձնակազմին կանչելու կոճակ և կայանատեղի հաշմանդամություն ունեցող անձանց համար։</dd>
+    </dl>
+    <div class="acts"><a class="btn" href="https://yandex.com/maps/org/visionmed/109092792590/" target="_blank" rel="noopener">Բացել քարտեզը</a></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">Կայքի առաջարկ Visionmed կլինիկայի համար։ Պաշտոնական կայք չէ։</div></footer>
+
+<script>
+const SERV = [
+  ['Տեսողության ստուգում','Բժիշկը ստուգում է տեսողության սրությունը, աչքի ճնշումը և ակնահատակը։'],
+  ['Լազերային տեսողության շտկում','Կարճատեսության, հեռատեսության և աստիգմատիզմի դեպքում։ Նախ ստուգում ենք՝ արդյոք այն հարմար է ձեզ։'],
+  ['Կատարակտի վիրահատություն','Պղտորված ոսպնյակը փոխարինում ենք արհեստականով։'],
+  ['Գլաուկոմայի բուժում','Հսկում ենք աչքի ճնշումը, որպեսզի պահպանենք տեսողությունը։'],
+  ['Ցանցաթաղանթի բուժում','Ախտորոշում և վիրահատություն ցանցաթաղանթի հիվանդությունների դեպքում։']
+];
+const $ = id => document.getElementById(id);
+const DAYS = ['Կիրակի','Երկուշաբթի','Երեքշաբթի','Չորեքշաբթի','Հինգշաբթի','Ուրբաթ','Շաբաթ'];
+const MON = ['հունվարի','փետրվարի','մարտի','ապրիլի','մայիսի','հունիսի','հուլիսի','օգոստոսի','սեպտեմբերի','հոկտեմբերի','նոյեմբերի','դեկտեմբերի'];
+function el(tag, text, cls) { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; }
+let why = 0, day = 0, time = '';
+
+const sizes = [...document.querySelectorAll('.chart button')];
+function size(s) { document.documentElement.dataset.size = s; sizes.forEach(b => b.setAttribute('aria-pressed', b.dataset.s === s)); }
+sizes.forEach(b => b.onclick = () => size(b.dataset.s)); size('4');
+
+SERV.forEach(([name, text], i) => {
+  const li = el('li'), a = el('a', 'Գրանցվել', 'btn btn--line'); a.href = '#book'; a.setAttribute('aria-label', 'Գրանցվել՝ ' + name);
+  a.onclick = () => { why = i; draw(); }; li.append(el('h3', name), el('p', text), a); $('list').append(li);
+});
+const dates = []; for (let d = new Date(); dates.length < 5;) { d = new Date(d); d.setDate(d.getDate() + 1); if (d.getDay() % 6) dates.push(d); }
+const label = d => DAYS[d.getDay()] + ', ' + MON[d.getMonth()] + ' ' + d.getDate();
+function group(box, items, chosen, pick) {
+  const had = [...box.children].indexOf(document.activeElement);
+  box.replaceChildren(...items.map((t, i) => { const b = el('button', t); b.type = 'button'; b.setAttribute('aria-pressed', chosen(t, i)); b.onclick = () => { pick(t, i); draw(); }; return b; }));
+  if (had >= 0 && box.children[had]) box.children[had].focus({ preventScroll: true });
+}
+function draw() {
+  group($('why'), SERV.map(s => s[0]), (_, i) => i === why, (_, i) => why = i);
+  group($('days'), dates.map(label), (_, i) => i === day, (_, i) => { day = i; time = ''; });
+  const free = ['09:30','10:00','11:00','11:30','12:30','14:00','15:00','16:00','16:30','17:00'].filter((_, i) => (i * 3 + day * 5) % 4);
+  group($('times'), free, t => t === time, t => time = t);
+  const box = $('done'); box.replaceChildren(); box.className = '';
+  if (!time) return;
+  box.className = 'done'; const p = el('p'); p.append(el('strong', label(dates[day]) + ', ' + time));
+  const call = el('a', 'Զանգահարել կլինիկա', 'btn'); call.href = 'tel:+37441900920'; const acts = el('div', '', 'acts'); acts.append(call);
+  box.append(p, el('p', SERV[why][0]), el('p', 'Իրական կայքում այստեղ այցելուն կգրի իր անունն ու հեռախոսը։ Սա փորձնական է, և ոչինչ չի ուղարկվել։'), acts);
+}
+draw();
+</script>
+</body>
+</html>
